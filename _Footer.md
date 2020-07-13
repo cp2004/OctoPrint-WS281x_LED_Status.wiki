@@ -1,0 +1,1 @@
+Thanks for using the plugin! If you have any questions, ping me on the [OctoPrint Discord](https://discord.octoprint.org) @cp2004 or on the [Community Forums](https://community.octoprint.org) @Charlie_Powell
