@@ -2,5 +2,5 @@
 
 ### Hi there! What do you need to know about?
 
-* [SPI Setup/Running without root](github.com)
-* [Configuration options](github.com)
+* [SPI Setup/Running without root](https://github.com/cp2004/OctoPrint-RGB_LED_Status/wiki/SPI-Setup-Running-without-root)
+* [Configuration options](https://github.com/cp2004/OctoPrint-RGB_LED_Status/wiki/Configuration-options)
