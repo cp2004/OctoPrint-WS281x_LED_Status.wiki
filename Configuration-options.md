@@ -43,5 +43,6 @@ You can select a colour (ignored for rainbow effects) and delay for each effect,
 * Color Wipe - wipe colour across, then blank
 * Color Wipe 2 - wipe colour across, then back again.
 * Pulse - fade brightness up and down
+* Bounce - bounce 3 LEDs from one side to the other
 * Rainbow - fade through the colours of the rainbow.
 * Rainbow cycle - cycle the rainbow along the LEDs 
