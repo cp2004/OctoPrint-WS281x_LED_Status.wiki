@@ -35,7 +35,7 @@ For heating, there is also:
 * Enable tracking bed heating
 
 ## Effects
-Printing event effects can be configured to be one of the below effects (visualisation coming soon!)
+Printing event effects can be configured to be one of the below effects _(visualisation coming soon!)_
 
 You can select a colour (ignored for rainbow effects) and delay for each effect, where delay is how long to wait between effects. Different effects look better with different delay values, for example pulse looks best with a low value, and the wipes like a higher value.
 
