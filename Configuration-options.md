@@ -21,7 +21,7 @@ The plugin can react to events fired by OctoPrint, and update the effect accordi
 * Print paused
 * Print failed (cancelled)
 
-You can choose an effect for each event, or choose not to react at all.
+You can choose an effect for each event, or choose not to react at all. [See the effects below.](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options#effects)
 
 ## Progress effects
 The plugin can also track progress of heating and printing. Heating is configured to begin tracking when a blocking heating command such as `M109` is sent to the printer, until something else is sent. Options for these effects include:
@@ -36,6 +36,8 @@ For heating, there is also:
 
 ## Effects
 Printing event effects can be configured to be one of the below effects (visualisation coming soon!)
+
+You can select a colour (ignored for rainbow effects) and delay for each effect, where delay is how long to wait between effects. Different effects look better with different delay values, for example pulse looks best with a low value, and the wipes like a higher value.
 
 * Solid colour - fairly obvious, sets all LEDs to a colour. 
 * Color Wipe - wipe colour across, then blank
