@@ -5,8 +5,41 @@ WS281x LED Status offers plenty of customisable options so you can make the plug
 LED Strip settings can be accessed from the settings page in a pop-up modal. Explained:
 
 * Strip type: the kind of your strip. Currently only supporting WS2811/WS2812 types. For WS2811 there are options for different colour orders, use these if the colours aren't as you expect them.
+* LED count: Number of LEDs you have on the strip. Please set this right as otherwise the effects will not scale right.
 * LED Pin: GPIO pin that the LED Strip is connected to. Only pin 10 is allowed, as that is the only pin that can be used without root access
 * Frequency: Frequency used to drive the LEDs. 800,000hz (800Khz) should be suitable for most strips, only change if you know your strip takes a different frequency.
 * LED channel: unsure
 * DMA channel: Raspberry Pi DMA channel to use. Changing this can have disastrous effects, for example DMA 5 can corrupt the file system.
-* 
+* Invert: invert the signal, used with certain level shifters that invert the signal, so we can invert it too to balance things out.
+
+## Printing effects
+The plugin can react to events fired by OctoPrint, and update the effect accordingly. Below are the events it currently reacts to:
+
+* Connected (Also known as 'idle')
+* Disconnected
+* Print success
+* Print paused
+* Print failed (cancelled)
+
+You can choose an effect for each event, or choose not to react at all.
+
+## Progress effects
+The plugin can also track progress of heating and printing. Heating is configured to begin tracking when a blocking heating command such as `M109` is sent to the printer, until something else is sent. Options for these effects include:
+
+* Enabled
+* Progress bar colour
+* Base colour
+For heating, there is also:
+* Enable tracking tool heating
+* Which tool to track: If you have a multiple extruder printer, you can enter the index of the tool you wish to track, with the first being 0
+* Enable tracking bed heating
+
+## Effects
+Printing event effects can be configured to be one of the below effects (visualisation coming soon!)
+
+* Solid colour - fairly obvious, sets all LEDs to a colour. 
+* Color Wipe - wipe colour across, then blank
+* Color Wipe 2 - wipe colour across, then back again.
+* Pulse - fade brightness up and down
+* Rainbow - fade through the colours of the rainbow.
+* Rainbow cycle - cycle the rainbow along the LEDs 
