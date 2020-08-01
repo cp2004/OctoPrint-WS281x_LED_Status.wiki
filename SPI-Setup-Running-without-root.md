@@ -9,10 +9,10 @@ The initial setup wizard will do this all for you, but if you want to do it your
 3. Increase the SPI Buffer size, so we can output more data. Needed to drive more than a handful of LEDs
 
    Add `spidev.bufsiz=32768` to /boot/cmdline.txt.
-4. Set the correct clock frequency. Needed to get the correct signal frequency. On a Raspberry Pi 3, this should be 250, Pi 4 should be 500
+4. Set the correct clock frequency. Needed to get the correct signal frequency. On a Raspberry Pi 3, this should be 250. **This step is not required on a Pi4**
 
    Add `core_freq=250` or `core_freq_min=500` to /boot/config.txt.
-5. Set a minimum clock frequency. Starting with the Raspberry Pi 4, the SPI frequency can change if the Pi is idling vs. 'working', which can cause the LEDs to misbehave and flicker, or change colour. Not required on earlier models.
+5. Set a minimum clock frequency. **Starting with the Raspberry Pi 4, **the SPI frequency can change if the Pi is idling vs. 'working', which can cause the LEDs to misbehave and flicker, or change colour. **Not required on earlier models.**
 
    Set `core_freq_min=500` in /boot/config.txt.
 
