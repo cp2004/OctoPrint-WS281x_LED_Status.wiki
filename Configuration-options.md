@@ -29,6 +29,7 @@ The plugin can also track progress of heating and printing. Heating is configure
 * Enabled
 * Progress bar colour
 * Base colour
+
 For heating, there is also:
 * Enable tracking tool heating
 * Which tool to track: If you have a multiple extruder printer, you can enter the index of the tool you wish to track, with the first being 0
@@ -46,3 +47,37 @@ You can select a colour (ignored for rainbow effects) and delay for each effect,
 * Bounce - bounce 3 LEDs from one side to the other
 * Rainbow - fade through the colours of the rainbow.
 * Rainbow cycle - cycle the rainbow along the LEDs 
+
+## Other features
+### M150 intercept  *(New in 0.4.0)*
+Plugin will intercept M150 commands, and display them on the LED strip. Commands should be formatted as below: -
+
+`M150 [P<intensity>] [R<intensity>] [G<intensity>] [B<intensity>] [W<intensity>]`
+
+**Parameters**
+* `P`: Brightness, max 255. If not included, defaults to set brightness within plugin settings.
+* `R`: Red intensity, max 255.
+* `G`: Green intensity, max 255 (Can also be `U` for Marlin compatibility)
+* `B`: Blue intensity, max 255
+* `W`: White intensity, max 255. Overrides any previous `R`, `G` or `B` value, to set white.
+
+All of the parameters are optional, and can be included in any order. Sending an empty `M150` command turns the LEDs off. (This is **not recommended!** Please see [@ Commands](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options/_edit#-commands) below)
+
+Examples:
+```
+M150 R255 G255  # Sets LEDs to yellow
+M150 G238 B255  # Sets to light-ish blue
+M150 W100       # Set to white, at 100 intensity
+M150 R255 P200  # Setss LEDs to red, at 200 brightness
+```
+
+### @ Commands *(New in 0.4.0)*
+*(From OctoPrint's documentation)*
+
+> @ commands (also known as host commands elsewhere) are special commands you may include in GCODE files streamed through OctoPrint to your printer or send as part of GCODE scripts, through the Terminal Tab, the API or plugins. Contrary to other commands they will never be sent to the printer but instead trigger functions inside OctoPrint.
+
+The plugin reacts to two @ commands, named:- 
+* `@WS_LIGHTSON`: Turns lights on, same as pressing switch in navbar.
+* `@WS_LIGHTSOFF`: Turns lights off.
+
+You may want to use these in gcode scripts, or at the end of a file.
