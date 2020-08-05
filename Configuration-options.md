@@ -67,8 +67,8 @@ Examples:
 ```
 M150 R255 G255  # Sets LEDs to yellow
 M150 G238 B255  # Sets to light-ish blue
-M150 W100       # Set to white, at 100 intensity
-M150 R255 P200  # Setss LEDs to red, at 200 brightness
+M150 W100       # Sets to white, at 100 intensity
+M150 R255 P200  # Sets LEDs to red, at 200 brightness
 ```
 
 ### @ Commands *(New in 0.4.0)*
