@@ -1,4 +1,6 @@
-The initial setup wizard will do this all for you, but if you want to do it yourself or know what is going on, read this
+There is a setup wizard in place that will do all the heavy lifting for you, but if you want to know how to do it yourself then read on:
+
+**Please note that you may have to reload the web interface after a restart of OctoPrint, to get the wizard to show up. It won't show up if all of the settings are already correct, but you should see a lightbulb in the navbar if the plugin is working as expected.**
 
 1. Add the Pi user to the gpio group. This means you can access the GPIO pins on the Raspberry Pi
 
@@ -16,4 +18,4 @@ The initial setup wizard will do this all for you, but if you want to do it your
 
    Set `core_freq_min=500` in /boot/config.txt.
 
-These options come from the `rpi_ws281x` library the plugin depends on, see more [here](https://github.com/rpi-ws281x/rpi-ws281x-python/tree/master/library)
+These settings are suggested by the `rpi_ws281x` library the plugin depends on, see more [here](https://github.com/rpi-ws281x/rpi-ws281x-python/tree/master/library) about running the library
