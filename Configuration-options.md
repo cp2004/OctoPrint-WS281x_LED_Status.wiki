@@ -20,6 +20,7 @@ The plugin can react to events fired by OctoPrint, and update the effect accordi
 * Print success
 * Print paused
 * Print failed (cancelled)
+* Printing (Overrides progress effect) *(New in 0.4.0)*
 
 You can choose an effect for each event, or choose not to react at all. [See the effects below.](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options#effects)
 
@@ -44,9 +45,16 @@ You can select a colour (ignored for rainbow effects) and delay for each effect,
 * Color Wipe - wipe colour across, then blank
 * Color Wipe 2 - wipe colour across, then back again.
 * Pulse - fade brightness up and down
-* Bounce - bounce 3 LEDs from one side to the other
+* Bounce - bounce 4 LEDs from one side to the other
+* Bounce solo - bounce a single LED from one side to the other *(New in 0.5.0)*
 * Rainbow - fade through the colours of the rainbow.
-* Rainbow cycle - cycle the rainbow along the LEDs 
+* Rainbow cycle - cycle the rainbow along the LEDs
+* Bouncy Balls - Two pixels bounce up and down, physics based effect *(New in 0.5.0)*
+* Crossover - Two pixels bounce from one side to another, in opposite directions *(New in 0.5.0)*
+* Blink - LEDs are all on, then off *(New in 0.5.0)*
+* Random - LEDs are a random colour, then change to more random colours! *(New in 0.5.0)*
+
+*(Note 0.5.0 is yet to be released)
 
 ## Other features
 ### M150 intercept  *(New in 0.4.0)*
