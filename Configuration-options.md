@@ -4,11 +4,12 @@ WS281x LED Status offers plenty of customisable options so you can make the plug
 
 LED Strip settings can be accessed from the settings page in a pop-up modal. Explained:
 
-* Strip type: the kind of your strip. Currently only supporting WS2811/WS2812 types. For WS2811 there are options for different colour orders, use these if the colours aren't as you expect them.
+* Strip type: the kind of your strip. 
+  Currently only supporting WS2811/WS2812 types. For WS2811 there are options for different colour orders, use these if the colours aren't as you expect them.
 * LED count: Number of LEDs you have on the strip. Please set this right as otherwise the effects will not scale right.
-* LED Pin: GPIO pin that the LED Strip is connected to. Only pin 10 is allowed, as that is the only pin that can be used without root access
+* LED Pin: GPIO pin that the LED Strip is connected to. Only pin 10 is allowed, as that is the only pin that can be used without root access.
 * Frequency: Frequency used to drive the LEDs. 800,000hz (800Khz) should be suitable for most strips, only change if you know your strip takes a different frequency.
-* LED channel: unsure
+* LED channel: Unsure what this one is, don't change it!
 * DMA channel: Raspberry Pi DMA channel to use. Changing this can have disastrous effects, for example DMA 5 can corrupt the file system.
 * Invert: invert the signal, used with certain level shifters that invert the signal, so we can invert it too to balance things out.
 
