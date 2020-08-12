@@ -6,6 +6,7 @@ LED Strip settings can be accessed from the settings page in a pop-up modal. Exp
 
 * Strip type: the kind of your strip you have. For supported hardware, see [this wiki page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Supported-hardware)
 * LED count: Number of LEDs you have on the strip. Please set this right as otherwise the effects will not scale right.
+* LED Brightness: Brightness. Expressed as a percentage, also available as a slider to edit. 
 * LED Pin: GPIO pin that the LED Strip is connected to. Only pin 10 is allowed, as that is the only pin that can be used without root access.
 * Frequency: Frequency used to drive the LEDs. 800,000hz (800Khz) should be suitable for most strips, only change if you know your strip takes a different frequency.
 * LED channel: Unsure what this one is, don't change it!
