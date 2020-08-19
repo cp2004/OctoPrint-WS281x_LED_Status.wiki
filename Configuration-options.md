@@ -52,10 +52,8 @@ You can select a colour (ignored for rainbow effects) and delay for each effect,
 * Rainbow cycle - cycle the rainbow along the LEDs
 * Bouncy Balls - Two pixels bounce up and down, physics based effect *(New in 0.5.0)*
 * Crossover - Two pixels bounce from one side to another, in opposite directions *(New in 0.5.0)*
-* Blink - LEDs are all on, then off *(New in 0.5.0)*
+* Blink - LEDs are all on, then off *(New in 0.5.0)* - Looks best with higher delay numbers.
 * Random - LEDs are a random colour, then change to more random colours! *(New in 0.5.0)*
-
-*(Note 0.5.0 is yet to be released)
 
 ## Other features
 ### M150 intercept  *(New in 0.4.0)*
@@ -79,6 +77,11 @@ M150 G238 B255  # Sets to light-ish blue
 M150 W100       # Sets to white, at 100 intensity
 M150 R255 P200  # Sets LEDs to red, at 200 brightness
 ```
+
+### Torch function *(New in 0.5.0)*
+Button in the navbar will set the LEDs to an effect for a certain amount of time. Although the default is 'Solid Color: White', this can actually be any effect. Same options as the rest of the effects.
+Stays on for a configurable length of time (default 15 secs), or if a new effect comes in sooner.
+Don't want the button? Turn it off in the settings!
 
 ### @ Commands *(New in 0.4.0)*
 *(From OctoPrint's documentation)*
