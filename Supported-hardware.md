@@ -1,7 +1,7 @@
 The plugin is backed by the [rpi_ws281x](https://github.com/rpi-ws281x/rpi-ws281x-python) Python library, for controlling the LED Strips. Currently supported strips are:
 
-* WS2811
-* WS2812 (inc. WS2812B variants)
+* WS2811 (inc. B variants)
+* WS2812 (inc. B variants)
 * SK6812 RGB
 * SK6812 RGBW - note that only the RGB space is used, for now.
 
