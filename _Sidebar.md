@@ -1,10 +1,10 @@
-* Home
-* Features
-* Effects
-* Setup
-  * Wiring your LEDs
-  * SPI Setup: Running without root
-  * LED Strip Configuration
+* [Home](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Home)
+* [Features](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Features)
+* [Effects](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Effects)
+* [Setup Guide](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Setup-Guide)
+  * [Wiring your LEDs](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Wiring-your-LEDs)
+  * [SPI Setup: Running without root](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
+  * [LED Strip Configuration](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration)
 
 ---
 
