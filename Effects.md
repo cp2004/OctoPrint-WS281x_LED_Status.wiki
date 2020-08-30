@@ -57,3 +57,7 @@ Sets all LEDs to a random colour, then changes a random pixel, to a new random c
 A physics based effect, simulating 2 balls bouncing up and down. Looks great on longer strips (and shorter ones too...).
 
 Unfortunately creating the simulation for this effect didn't work, so is unavailable for now. Sorry!
+
+---
+
+Simulations created with TinkerCAD's circuits options. I translated my plugin's python code for running the effects into an Arduino sketch (C++) then recorded each effect.
