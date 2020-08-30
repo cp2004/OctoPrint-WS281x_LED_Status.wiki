@@ -1,7 +1,5 @@
 Here are all of the available effects that you can select in the plugin, with fancy visualisations!
 
-At the end of the page I have detailed what my personal `delay` values are for each effect, just to give an idea, since different effects want different speeds.
-
 ## Effect Options
 Standard options available for all effects
 * Effect: One of the effects detailed below
