@@ -1,0 +1,1 @@
+Placeholder for LED strip configuration options & explaination
