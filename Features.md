@@ -1,5 +1,6 @@
 Here you can see details of all the available features in the plugin, what they do, how to use them, and their configuration options.
 
+For many of these items below, they reference 'effects' - you can see all of the options for effects on the [effects page](
 ## Printing event tracking
 At the core of the plugin is it's event reacting effects. The first feature to be created, and the most used!
 
