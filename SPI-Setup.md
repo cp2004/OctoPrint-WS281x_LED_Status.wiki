@@ -2,9 +2,13 @@ The plugin utilises the Raspberry Pi's SPI interface to push data to the LEDs, s
 
 If you want to find out more about the actions it performs, or troubleshoot them then they are listed below.
 
-**TODO** gif of setup wizard completion.
+Here's the wizard in action:
+
+<img src="https://github.com/cp2004/OctoPrint-WS281x_LED_Status/raw/master/assets/wizard.gif" width=50% alt="Wizard gif">
 
 **Please note that you may have to reload the web interface after a restart of OctoPrint, to get the wizard to show up. It won't show up if all of the settings are already correct, but you should see a lightbulb in the navbar if the plugin is working as expected.**
+
+### Behind the scenes setup (What the wizard does)
 
 1. Add the `pi` user to the `gpio` group. This means you can access the GPIO pins on the Raspberry Pi. Already configured on many newer OctoPi images.
 
