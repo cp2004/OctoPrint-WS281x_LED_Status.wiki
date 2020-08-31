@@ -52,9 +52,9 @@ M150 R255 P200  # Sets LEDs to red, at 200 brightness
 ```
 
 ## LED On/Off from navbar
-A button in the navbar will turn the LEDs on and off, until it is switched back on.
+A button in the navbar will turn the LEDs on and off, until it is switched back on. The button on the left is for on/off.
 
-**TODO: image of button**
+![navbar buttons](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/navbar_buttons.png)
 
 ## Host @ commands
 *(From OctoPrint's documentation)*
@@ -68,6 +68,6 @@ The plugin reacts to two @ commands, named:-
 These commands can be used in g-code scripts, or in custom controls in apps - see here for [instructions for OctoRemote](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/6#issuecomment-668110507)
 
 ## Torch mode
-You can select an effect that you can manually trigger from the navbar too. This effect runs for the time configured, then it goes back to the previous one. 
+You can select an effect that you can manually trigger from the navbar too. This effect runs for the time configured, then it goes back to the previous one. The torch button can be turned on and off via the settings interface.
 
-**TODO: Add image of button**
+![navbar buttons](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/navbar_buttons.png)
