@@ -1,3 +1,5 @@
+# This page has been deprecated in favour of the new wiki, you can find it's equivalent [here](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration#strip-type)
+
 The plugin is backed by the [rpi_ws281x](https://github.com/rpi-ws281x/rpi-ws281x-python) Python library, for controlling the LED Strips. Currently supported strips are:
 
 * WS2811 (inc. B variants)
