@@ -1,3 +1,5 @@
+# This page has been deprecated in favour of the new wiki, you can find it's equivalent [here](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Wiring-your-LEDs)
+
 The most important part of the setup! Getting your LEDs connected.
 
 I recommend this guide from Adafruit, [Raspberry Pi Wiring](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring) to get you setup.
