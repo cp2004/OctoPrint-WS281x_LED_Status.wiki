@@ -1,4 +1,4 @@
-I've tried to make the plugin as easy to setup as possible, well it was already easy but with this guide its even easier!
+I've tried to make the plugin as easy to setup as possible, and while it was already easy with this guide its even easier!
 
 **It boils down to 4 quick steps:**
 * Install the plugin
