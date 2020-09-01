@@ -37,7 +37,7 @@ Cycles all the LEDs through the rainbow
 ![Rainbow effect](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/rainbow.gif)
 
 ### Rainbow Cycle
-Rainbow that cycles across the rainbow, so a full rainbow is across the whole strip at once
+Rainbow that cycles across the strip, so a full rainbow is across the whole strip at once
 ![Rainbow Cycle effect](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/rainbow_cycle.gif)
 
 ### Crossover
