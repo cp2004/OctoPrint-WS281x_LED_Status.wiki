@@ -1,3 +1,5 @@
+# This page has been deprecated in favour of the new wiki, please take a look at the [home page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki) as this page has been split into several new pages.
+
 WS281x LED Status offers plenty of customisable options so you can make the plugin fit your needs well. This pages will attempt to explain most of them, if they are not obvious.
 
 ## Strip settings
