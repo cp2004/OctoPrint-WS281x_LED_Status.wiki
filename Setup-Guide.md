@@ -28,4 +28,4 @@ There is a wizard on load of the plugin (if necessary) to configure the underlyi
 The final step. All that's left now is for you to select the right strip type, and enter your number of LEDs, and off we go! You can read more about these steps in the [LED Configuration](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration) sup-page.
 
 ### Support my work on the plugin!
-Well, not a mandatory step. If you think the effort I have put in to creating this plugin in my free time was worth it, feel free to [support it's development] through Github Sponsors. Thank you for your support!
+Well, not a mandatory step. If you think the effort I have put in to creating this plugin in my free time was worth it, feel free to [support it's development](https://github.com/sponsors/cp2004) through Github Sponsors. Thank you for your support!
