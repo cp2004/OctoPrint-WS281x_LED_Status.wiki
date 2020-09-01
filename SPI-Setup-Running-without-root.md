@@ -1,3 +1,5 @@
+# This page has been deprecated in favour of the new wiki, you can find it's equivalent [here](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
+
 There is a setup wizard in place that will do all the heavy lifting for you, but if you want to know how to do it yourself then read on:
 
 **Please note that you may have to reload the web interface after a restart of OctoPrint, to get the wizard to show up. It won't show up if all of the settings are already correct, but you should see a lightbulb in the navbar if the plugin is working as expected.**
