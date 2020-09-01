@@ -1,6 +1,5 @@
 # WS281X LED Status Wiki
 
-**Note that this wiki is currently being re-written, so please bear with me! The pages below will get you all the information you need for now.**
 ### The pages below will get you where you need to be, for usage of the plugin.
 Question not answered here? Get in touch!
 
