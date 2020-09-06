@@ -11,6 +11,8 @@ Make sure you have the correct order of RGB strip selected in the strip settings
 ## Can't find the plugin after installed
 Make sure you restart the OctoPrint server, and reload the web interface. You should see the wizard pop up, or the light/torch icon in the navbar.
 
+[Initial report](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/12)
+
 ## Unable to initialize SPI
 If you get the error:
 
