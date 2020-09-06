@@ -1,5 +1,3 @@
-# heads up! The wiring diagrams are wrong. The text is right. Will be fixed shortly
-
 Wiring LEDs to your Raspberry Pi is the most important step! It only requires a couple of steps to set up, WS281x LEDs are very simple with their 3 wires.
 
 The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring). Wiring images are created using Fritzing, please let me know if you spot something wrong!
