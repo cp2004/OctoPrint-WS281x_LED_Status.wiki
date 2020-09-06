@@ -2,7 +2,7 @@
 
 Wiring LEDs to your Raspberry Pi is the most important step! It only requires a couple of steps to set up, WS281x LEDs are very simple with their 3 wires.
 
-The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring). Some of the images have been copied from their page, for illustrative purposes only.
+The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring). Wiring images are created using Fritzing, please let me know if you spot something wrong!
 
 **Make sure you have a sufficient power supply!** You cannot power more than a handful of pixels direct from the Raspberry Pi (it can output max 500mA, which with a printer and camera connected leaves little left over for LEDs). The best option, as demonstrated below, is an external 5V power supply.
 
@@ -21,7 +21,7 @@ Wiring of this is as follows:
 * Power supply GND to LED GND - common ground between power supply and Pi
 * Power supply 5V to LED 5V
 
-<!-- ![No shift wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_no_shift.png) -->
+![No shift wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_no_shift.png)
 
 ### Level shifting chip
 You can use a level shifting chip to convert the signals from 3.3v to 5v. Recommended one to use is a 74AHCT125, I have this and it works well.
@@ -36,7 +36,7 @@ Wiring of this is as follows:
 * Power supply 5V to 74AHCT125 VCC
 * Power supply 5V to LED 5V
 
-<!-- ![Level shifter wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_level_shifter.png) -->
+![Level shifter wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_level_shifter.png)
 
 ### Wiring with a diode
 The diode method is a quick way to reduce the power supply voltage slightly, so that the LED strip can read the 3.3v. **Make sure you have a diode that can cope with the amount of power drawn!** Also as a result of them running a little less that 5V the LEDs may not be as bright.
@@ -48,4 +48,4 @@ Wiring is as follows:
 * Power supply ground to LED GND
 * Power supply 5V to 1N4001 diode anode (side without the stripe)
 
-<!-- ![Diode wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_diode.png) -->
+![Diode wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_diode.png)
