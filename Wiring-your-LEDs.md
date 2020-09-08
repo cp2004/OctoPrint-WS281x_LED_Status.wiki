@@ -4,7 +4,7 @@ The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://lea
 
 **Make sure you have a sufficient power supply!** You cannot power more than a handful of pixels direct from the Raspberry Pi (it can output max 500mA, which with a printer and camera connected leaves little left over for LEDs). The best option, as demonstrated below, is an external 5V power supply.
 
-You can only use one strip at a time with the Raspberry Pi, due to hardware limitations. If you have more than one, you can 'chain' them together to make one longer strip if you would like.
+Unfortunately, using SPI you can only use one strip at a time with the Raspberry Pi, due to hardware limitations. If you have more than one, you can 'chain' them together to make one longer strip if you would like.
 
 ## Raspberry Pi Wiring
 The hardest part about wiring with a Raspberry Pi is connecting up the 3.3v logic from the Pi to the strip that wants 5v. There are several ways you can do this, which are described in more detail below.
