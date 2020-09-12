@@ -19,6 +19,7 @@ Wiring of this is as follows:
 * Power supply GND to LED GND - common ground between power supply and Pi
 * Power supply 5V to LED 5V
 
+*this picture is missing the wire between the two ground pins (pi -> power supply)* - to be fixed soon
 ![No shift wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_no_shift.png)
 
 ### Level shifting chip
