@@ -1,6 +1,6 @@
 Here you can see details of all the available features in the plugin, what they do, how to use them, and their configuration options.
 
-For many of these items below, they reference 'effects' - you can see all of the options for effects on the [effects page](
+For many of these items below, they reference 'effects' - you can see all of the options for effects on the [effects page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Effects)
 ## Printing event tracking
 At the core of the plugin is it's event reacting effects. The first feature to be created, and the most used!
 
