@@ -4,21 +4,21 @@ Used to help check that they are all still valid when messing about with the wik
 
 # 0.5.0/1
 
-## Overview
+### Overview
 
 * https://github.com/cp2004/OctoPrint-ws281x_led_status/wiki/Configuration-options
 
-## Strip settings
+### Strip settings
 
 
-## Printing effects
+### Printing effects
 
-## Progress effects
+### Progress effects
 
-## Features
+### Features
 
 * https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options#m150-intercept--new-in-040
 
-## Utilities
+### Utilities
 
-## About
+### About
