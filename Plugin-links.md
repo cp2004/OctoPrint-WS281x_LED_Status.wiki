@@ -1,0 +1,24 @@
+This page lists all the links that are embedded in the plugin, to this wiki.
+
+Used to help check that they are all still valid when messing about with the wiki (like re-writing it...)
+
+# 0.5.0/1
+
+## Overview
+
+* https://github.com/cp2004/OctoPrint-ws281x_led_status/wiki/Configuration-options
+
+## Strip settings
+
+
+## Printing effects
+
+## Progress effects
+
+## Features
+
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options#m150-intercept--new-in-040
+
+## Utilities
+
+## About
