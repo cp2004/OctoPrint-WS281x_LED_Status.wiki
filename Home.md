@@ -1,4 +1,4 @@
-# WS281X LED Status Wiki
+# WS281X LED Status documentation
 
 ### The pages below will get you where you need to be, for usage of the plugin.
 Question not answered here? Get in touch!
