@@ -22,7 +22,7 @@ I will aim to support 2 minor releases, so the links should stay valid until the
 
 ### Features
 
-* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Configuration-options#m150-intercept--new-in-040
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Features
 
 ### Utilities
 
