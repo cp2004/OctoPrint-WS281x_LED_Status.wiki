@@ -10,6 +10,7 @@ Question not answered here? Get in touch!
   * [Wiring your LEDs](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Wiring-your-LEDs)
   * [SPI Setup](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
   * [LED Strip Configuration](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration)
+* [Utilities](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Utilities)
 * [Troubleshooting Guide](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Troubleshooting-Guide)
 * Contributing to the plugin
   * [General guide](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/CONTRIBUTING.md)
