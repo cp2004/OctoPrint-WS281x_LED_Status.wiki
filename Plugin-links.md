@@ -14,7 +14,7 @@ I will aim to support 2 minor releases, so the links should stay valid until the
 
 ### Printing effects
 
-* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Effects
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Features#printing-event-tracking
 
 ### Progress effects
 
