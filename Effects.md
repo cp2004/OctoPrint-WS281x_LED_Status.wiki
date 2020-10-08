@@ -54,7 +54,7 @@ Sets all LEDs to a random colour, then changes a random pixel, to a new random c
 ![Random effect](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/random.gif)
 
 ### Bouncy Balls
-A physics based effect, simulating 2 balls bouncing up and down. Looks great on longer strips (and shorter ones too...).
+A physics based effect, simulating 2 balls bouncing up and down. Looks great on longer strips (and shorter ones too...!).
 
 Unfortunately creating the simulation for this effect didn't work, so is unavailable for now. Sorry!
 
