@@ -1,7 +1,6 @@
 # WS281X LED Status documentation
 
-#### Hopefully the pages below will get you where you need to be, for usage of the plugin.
-Question not answered here? Get in touch!
+#### Hopefully all of the pages below will get you where you need to be, for usage of the plugin. Question not answered here? Get in touch!
 
 * [Home](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Home)
 * [Features](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Features)
