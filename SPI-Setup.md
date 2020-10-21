@@ -10,25 +10,41 @@ Here's the wizard in action:
 
 ### Behind the scenes setup (What the wizard does)
 
-1. Add the `pi` user to the `gpio` group. This means you can access the GPIO pins on the Raspberry Pi. Already configured on many newer OctoPi images.
+#### 1:
 
-   Run `sudo adduser pi gpio` to do so, or `groups pi` to check if Pi is already there.
+*Add the `pi` user to the `gpio` group.* This means you can access the GPIO pins on the Raspberry Pi. Already configured on many newer OctoPi images.
 
-2. Enable SPI, which is how the plugin will drive the LEDs.
+Run `sudo adduser pi gpio` to do so, or `groups pi` to check if Pi is already there.
 
-   Can be done through `raspi-config` or by adding `dtparam=spi=on` to /boot/config.txt (Easier!). Requires root access.
+#### 2:
 
-3. Increase the SPI Buffer size, so we can output more data. Needed to drive more than a handful of LEDs
+ Enable SPI, which is how the plugin will drive the LEDs.
 
-   Add `spidev.bufsiz=32768` to the end of /boot/cmdline.txt. Requires root access.
+Can be done through `raspi-config` or by adding `dtparam=spi=on` to /boot/config.txt (Easier!). Requires root access.
 
-4. Set the correct clock frequency. Needed to get the correct signal frequency. On a Raspberry Pi 3, this should be 250. **This step is not required on a Pi4, it is ignored.**
+#### 3:
 
-   Add `core_freq=250` to `/boot/config.txt`. Requires root access.
+Increase the SPI Buffer size, so we can output more data. Needed to drive more than a handful of LEDs
 
-5. Set a minimum clock frequency. **Starting with the Raspberry Pi 4,** the SPI frequency can change if the Pi is idling vs. 'working', which can cause the LEDs to misbehave and flicker, or change colour. **Not required on earlier models.**
+Add `spidev.bufsiz=32768` to the end of /boot/cmdline.txt. Requires root access.
+
+#### 4:
+
+**Raspberry Pi 3 or earlier only. Should be removed for Pi 4.**
+
+Set the correct clock frequency. Needed to get the correct signal frequency. On a Raspberry Pi 3, this should be 250. **This step is not required on a Pi4, it should be removed from the config**
+
+Add `core_freq=250` to `/boot/config.txt`. Requires root access.
+
+#### 5:
+
+**Raspberry Pi 4 only. Should be removed for all others.**
+
+Set a minimum clock frequency. **Starting with the Raspberry Pi 4,** the SPI frequency can change if the Pi is idling vs. 'working', which can cause the LEDs to misbehave and flicker, or change colour. **Not required on earlier models.**
 
    Set `core_freq_min=500` in /boot/config.txt. Requires root access.
+
+---
 
 ### Origin of the settings
 
