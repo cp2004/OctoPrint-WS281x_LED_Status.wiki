@@ -1,3 +1,5 @@
+#### This page is due a re-write, so please bear with if it is a little unclear!
+
 The plugin utilises the Raspberry Pi's SPI interface to push data to the LEDs, so that we don't have to run OctoPrint as root. There are a couple of things that need to be taken care of for using the plugin, so helpfully I have created a setup wizard that will do all the heavy lifting for you. All you need is the password for your Raspberry Pi (if you haven't changed this, it is the default `raspberry` - **though you really should do for security!**).
 
 If you want to find out more about the actions it performs, or troubleshoot them then they are listed below.
