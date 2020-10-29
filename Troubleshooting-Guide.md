@@ -15,9 +15,7 @@ Make sure you restart the OctoPrint server, and reload the web interface. You sh
 
 ## I restored an OctoPrint backup to a new install, but the LEDs no longer work?
 
-It is likely that the OS level config is incorrect. You can follow this part of the setup guide again, you will have to do it manually (working on a solution for that!):
-
-[Setting up SPI](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
+It is likely that the OS level config is incorrect. To fix this, please head to the OS Configuration Test section (under 'Utilities') to run a test and fix the configuration. [Setting up SPI page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup#os-configuration-test)
 
 ## Unable to initialize SPI
 If you get the error:
