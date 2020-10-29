@@ -1,53 +1,31 @@
-#### This page is due a re-write, so please bear with if it is a little unclear!
+The plugin uses the Raspberry Pi's SPI interface to push data to the LED strip, rather than PWM since it doesn't need to be run as root to use SPI.
 
-The plugin utilises the Raspberry Pi's SPI interface to push data to the LEDs, so that we don't have to run OctoPrint as root. There are a couple of things that need to be taken care of for using the plugin, so helpfully I have created a setup wizard that will do all the heavy lifting for you. All you need is the password for your Raspberry Pi (if you haven't changed this, it is the default `raspberry` - **though you really should do for security!**).
+As a result of this, there are a couple of OS level configuration items that need to be handled. Luckily for you, the plugin makes this very easy for you to do by providing a UI to run the commands.
 
-If you want to find out more about the actions it performs, or troubleshoot them then they are listed below.
+## Initial Setup Wizard
 
-Here's the wizard in action:
+**Note:** You may need to reload the web UI after installing the plugin, to get the wizard to show up. It will not display if all settings are correct.
 
-<img src="https://github.com/cp2004/OctoPrint-WS281x_LED_Status/raw/master/assets/wizard.gif" width=50% alt="Wizard gif">
+* **Add the `pi` user to the `gpio` group.** Already configured on newer images. Means the `pi` users can access the GPIO pins.
+   * Runs `sudo adduser pi gpio`
 
-**Please note that you may have to reload the web interface after a restart of OctoPrint, to get the wizard to show up. It won't show up if all of the settings are already correct, but you should see a lightbulb in the navbar if the plugin is working as expected.**
+* **Enable SPI.** The plugin uses SPI to drive the LEDs, which is disabled by default and needs to be turned on.
+   * Adds `dtparam=spi=on` to `/boot/config.txt`
 
-### Behind the scenes setup (What the wizard does)
+* **Increase SPI buffer size.** Whilst the plugin will work without this, it will only work well with a handful of LEDs.
+   * Adds `spidev.bufsize=32768` to the end of `/boot/cmdline.txt`
 
-#### 1:
+* **Set compatible clock frequency - *Raspberry Pi 3 or earlier only, not required for a Pi 4***
+  The Pi 3's default internal clock frequency is not compatible with SPI, so it needs to be set to 250 to be compatible.
+   * Adds `core_freq=250` to `/boot/config.txt`
 
-*Add the `pi` user to the `gpio` group.* This means you can access the GPIO pins on the Raspberry Pi. Already configured on many newer OctoPi images.
+* **Set a minimum clock frequency - *Raspberry Pi 4 only***
+  On a Raspberry Pi 4, the clock frequency is dynamic and can change when the pi is 'idle' vs. 'working', which causes LEDs to flicker, change colour, or stop working completely. By setting a minimum the same as the max, we stop this dynamic clocking.
+   * Add `core_freq_min=500` to `/boot/config.txt`
 
-Run `sudo adduser pi gpio` to do so, or `groups pi` to check if Pi is already there.
+## OS Configuration test
 
-#### 2:
+At any time, you can run a test of the above settings, using the configuration test dialog. New in 0.6.0, you can access this in the settings page under 'Utilities'. 
+When you run the test, it will tell you if all of the above steps are filled in correctly, and if they are not, prompt you to fix it with a handy button. 
 
- Enable SPI, which is how the plugin will drive the LEDs.
-
-Can be done through `raspi-config` or by adding `dtparam=spi=on` to /boot/config.txt (Easier!). Requires root access.
-
-#### 3:
-
-Increase the SPI Buffer size, so we can output more data. Needed to drive more than a handful of LEDs
-
-Add `spidev.bufsiz=32768` to the end of /boot/cmdline.txt. Requires root access.
-
-#### 4:
-
-**Raspberry Pi 3 or earlier only. Should be removed for Pi 4.**
-
-Set the correct clock frequency. Needed to get the correct signal frequency. On a Raspberry Pi 3, this should be 250. **This step is not required on a Pi4, it should be removed from the config**
-
-Add `core_freq=250` to `/boot/config.txt`. Requires root access.
-
-#### 5:
-
-**Raspberry Pi 4 only. Should be removed for all others.**
-
-Set a minimum clock frequency. **Starting with the Raspberry Pi 4,** the SPI frequency can change if the Pi is idling vs. 'working', which can cause the LEDs to misbehave and flicker, or change colour. **Not required on earlier models.**
-
-   Set `core_freq_min=500` in /boot/config.txt. Requires root access.
-
----
-
-### Origin of the settings
-
-These settings are suggested by the `rpi_ws281x` library that the plugin depends on, you can see more [here](https://github.com/rpi-ws281x/rpi-ws281x-python/tree/master/library) about running the library on the various Pi models.
+This data is also logged to `octoprint.log` on startup, to help me with diagnosing issues reported to rule out this configuration.
