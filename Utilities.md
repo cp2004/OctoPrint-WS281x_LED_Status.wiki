@@ -6,9 +6,12 @@ Provided for convenience, I make no claim that they are 100% accurate.
 
 ## LED Strip test
 
-**Requires M150 intercept to be enabled**
+**Requires M150 intercept to be enabled & printer to be connected**
 
 Press the 4 buttons to check that each segment of your LEDs are working. Useful if the colours are showing wrong, some LEDs don't work or anything hardware related. Each button sets that colour to maximum intensity, to isolate the individual colours.
+
+## OS Configuration Test
+The popup box will run a configuration test on your OS. For more details on what OS configuration it tests, please see the [SPI Setup page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
 
 ## Power Calculation
 
