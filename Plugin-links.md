@@ -2,7 +2,7 @@ This page lists all the links that are embedded in the plugin, to this wiki.
 
 Used to help check that they are all still valid when messing about with the wiki (like re-writing it...)
 
-I will aim to support 2 minor releases, so the links should stay valid until then. **Current: 0.5.1**
+I will aim to support 2 minor releases, so the links should stay valid until then. **Current: 0.6.0**, Supported: **0.5.x**
 
 # 0.6.0
 
