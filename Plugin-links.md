@@ -33,7 +33,7 @@ I will aim to support 2 minor releases, so the links should stay valid until the
 
 * https://github.com/sponsors/cp2004
 
-# 0.5.0/1
+# 0.5.X
 
 ### Overview
 
