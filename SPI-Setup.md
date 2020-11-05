@@ -21,7 +21,7 @@ As a result of this, there are a couple of OS level configuration items that nee
 
 * **Set a minimum clock frequency - *Raspberry Pi 4 only***
   On a Raspberry Pi 4, the clock frequency is dynamic and can change when the pi is 'idle' vs. 'working', which causes LEDs to flicker, change colour, or stop working completely. By setting a minimum the same as the max, we stop this dynamic clocking.
-   * Add `core_freq_min=500` to `/boot/config.txt`
+   * Adds `core_freq_min=500` to `/boot/config.txt`
 
 ## OS Configuration test
 
