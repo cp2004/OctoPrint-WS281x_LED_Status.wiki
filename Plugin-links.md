@@ -28,9 +28,16 @@ I will aim to support 2 minor releases, so the links should stay valid until the
 ### Utilities
 
 * https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Utilities
+#### OS Config Test
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup
 
 ### About
 
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/releases
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki
+* https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/new?assignees=&labels=type%3A+question&template=question.md&title=
+* https://discord.octoprint.org/
+* https://community.octoprint.org/
 * https://github.com/sponsors/cp2004
 
 # 0.5.X
