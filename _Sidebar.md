@@ -9,7 +9,7 @@
 * [Tips and Tricks](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Tips-and-Tricks)
 * [Troubleshooting Guide](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Troubleshooting-Guide)
 * Contributing to the plugin
-  * [General guide](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/CONTRIBUTING.md)
+  * [General guide (CONTRIBUTING.md)](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/CONTRIBUTING.md)
   * [Adding more effects](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/How-to-make-new-effects)
 
 --- 
