@@ -1,4 +1,4 @@
-Wiring LEDs to your Raspberry Pi is the most important step! It only requires a couple of steps to set up, WS281x LEDs are very simple with their 3 wires.
+Wiring LEDs to your Raspberry Pi is the most important step! It only requires a couple of connections to set up, WS281x LEDs are very simple with their 3 wires.
 
 The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring). Wiring images are created using Fritzing, please let me know if you spot something wrong!
 
@@ -22,7 +22,9 @@ Wiring of this is as follows:
 ![No shift wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_no_shift.png)
 
 ### Level shifting chip
-You can use a level shifting chip to convert the signals from 3.3v to 5v. Recommended one to use is a 74AHCT125, I have this and it works well.
+You can use a level shifting chip to convert the signals from 3.3v to 5v. Recommended one to use is a 74AHCT125, I have this and it works well. 
+
+**Please note that whilst the wiring below is on a breadboard, this is for illustrative purposes and is not suitable for high current installations. Test with a breadboard and few LEDs, then connect directly.**
 
 Wiring of this is as follows:
 * Pi GPIO 10 to 74AHCT125 pin 1A
@@ -38,6 +40,8 @@ Wiring of this is as follows:
 
 ### Wiring with a diode
 The diode method is a quick way to reduce the power supply voltage slightly, so that the LED strip can read the 3.3v. **Make sure you have a diode that can cope with the amount of power drawn!** Also as a result of them running a little less that 5V the LEDs may not be as bright.
+
+**Please note that whilst the wiring below is on a breadboard, this is for illustrative purposes and is not suitable for high current installations. Test with a breadboard and few LEDs, then connect directly.**
 
 Wiring is as follows:
 * Pi pin 10 to LED DIN (data)
