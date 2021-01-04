@@ -51,3 +51,7 @@ Wiring is as follows:
 * Power supply 5V to 1N4001 diode anode (side without the stripe)
 
 ![Diode wiring](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/blob/master/assets/wiring_diode.png)
+
+---
+
+#### Next step: [SPI Setup](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/SPI-Setup)
