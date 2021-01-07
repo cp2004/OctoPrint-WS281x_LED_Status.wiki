@@ -18,6 +18,6 @@ By using the power of [@ commands](https://github.com/cp2004/OctoPrint-WS281x_LE
     @WS_TORCH_OFF
     @WS_LIGHTOFF
     ```
-That's it. Here is picture of the settings mentioned:
+That's it. Here is picture of the settings mentioned, provided by a user. Enter the above commands in the OctoLapse settings shown:
 
 ![OctoLapse settings](https://cdn.discordapp.com/attachments/704958479709765736/779374130456821790/unknown.png)
