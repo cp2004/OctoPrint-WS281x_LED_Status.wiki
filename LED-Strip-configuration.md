@@ -36,7 +36,7 @@ Sets the maximum brightness the LEDs will hit. Most effects use this, with (curr
 How many LEDs have you got?
 
 #### GPIO Pin
-10. Technically possible to use other pins, but as OctoPrint can't (by default) be run as root it cannot be changed.
+10. Technically possible to use other pins, but as OctoPrint should not be run as root you should keep it at 10.
 
 #### Frequency
 800000 hz (800 khz) - Only included for backwards compatibility with old strips which used 400 khz, not usually changed.
