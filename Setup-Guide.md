@@ -13,7 +13,7 @@ It may sound intimidating, but its easy, I assure you!
 Install via OctoPrint's bundled [Plugin Manager](https://docs.octoprint.org/en/master/bundledplugins/pluginmanager.html)
 or manually using this URL:
 
-    https://github.com/cp2004/OctoPrint-WS281x_LED_Status/archive/master.zip
+    https://github.com/cp2004/OctoPrint-WS281x_LED_Status/releases/latest/download/release.zip
 
 Once you have installed and enabled the plugin, OctoPrint will prompt you to restart the server. Once it is back up, please note **you may have to refresh the page in order for the wizard dialog to show up.**
 
