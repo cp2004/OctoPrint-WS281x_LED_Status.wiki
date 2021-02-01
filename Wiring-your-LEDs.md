@@ -4,7 +4,7 @@ The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://lea
 
 **Make sure you have a sufficient power supply!** You cannot power more than a handful of pixels direct from the Raspberry Pi (it can output max 500mA, which with a printer and camera connected leaves little left over for LEDs). The best option, as demonstrated below, is an external 5V power supply.
 
-Unfortunately, using SPI you can only use one strip at a time with the Raspberry Pi, due to hardware limitations. If you have more than one, you can 'chain' them together to make one longer strip if you would like.
+Unfortunately, using SPI you can **only use one strip at a time with the Raspberry Pi**, due to hardware limitations. If you have more than one, you can 'chain' them together to make one longer strip if you would like.
 
 **For a list of compatible strips**, please see [the LED strip configuration page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration#strip-type).
 
