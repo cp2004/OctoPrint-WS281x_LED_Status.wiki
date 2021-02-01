@@ -24,6 +24,9 @@ If you get the error:
 
 From the `plugin_ws281x_led_status_debug.log` then it likely means that you have some extra peripherals attached to your Pi, that are taking up the SPI channels, therefore conflicting with the plugin's use of SPI.
 
+#### [Specific to an Elecrow 5 inch HDMI touchscreen](https://www.elecrow.com/wiki/index.php?title=RC050_5_inch_HDMI_800_x_480_Capacitive_Touch_LCD_Display_for_Raspberry_Pi/_PC/_SONY_PS4)
+User reported that SPI failed to initialise with the above screen, however commenting out the lines the guide asked you to enter meant that both the screen and LEDs could work at the same time.
+
 ## No LED output on a Raspberry Pi 4B (rev 1.4), and the log says 'Unsupported board'
 
 The dependency that this plugin relies on was not updated to add support for these boards as of the last release of the plugin. Please see [this issue](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/73) for instructions of how to fix it.
@@ -32,5 +35,4 @@ The dependency that this plugin relies on was not updated to add support for the
 
 Some strips do not like 3.3V signals, and if you do use 3.3v (**without level shifter**) then please keep the wires to the LEDs fairly short to avoid voltage drop.
 
-#### [Elecrow 5 inch HDMI touchscreen](https://www.elecrow.com/wiki/index.php?title=RC050_5_inch_HDMI_800_x_480_Capacitive_Touch_LCD_Display_for_Raspberry_Pi/_PC/_SONY_PS4)
-User reported that SPI failed to initialise with the above screen, however commenting out the lines the guide asked you to enter meant that both the screen and LEDs could work at the same time.
+
