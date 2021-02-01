@@ -20,7 +20,9 @@ It is likely that the OS level config is incorrect. To fix this, please head to 
 ## Unable to initialize SPI
 If you get the error:
 
-`ws2811_init failed with code -13 (Unable to initialize SPI)`
+```
+ws2811_init failed with code -13 (Unable to initialize SPI)
+```
 
 From the `plugin_ws281x_led_status_debug.log` then it likely means that you have some extra peripherals attached to your Pi, that are taking up the SPI channels, therefore conflicting with the plugin's use of SPI.
 
