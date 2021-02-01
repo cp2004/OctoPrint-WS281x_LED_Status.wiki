@@ -2,10 +2,10 @@ This is going to be an ever-evolving page, as I learn of common issues people id
 
 ### Got something you think should be on my list here? Ping me on the [OctoPrint Discord](https://discord.octoprint.org) @cp2004 or open an issue and I'll look into adding it. It helps both myself & other users, since people may come across the same issues you have.
 
-## My LEDs flicker and change colour loads!
+## LEDs flicker and change colour loads
 Check you have a common ground between an external power supply, and the Pi. See more (including an example video) in the [ticket here](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/25)
 
-## The colours of my LEDs are wrong!
+## The colours of my LEDs are wrong
 Make sure you have the correct order of RGB strip selected in the strip settings. You can use the LED Strip test to help debug this issue quickly.
 
 ## Can't find the plugin after installed
@@ -23,6 +23,10 @@ If you get the error:
 `ws2811_init failed with code -13 (Unable to initialize SPI)`
 
 From the `plugin_ws281x_led_status_debug.log` then it likely means that you have some extra peripherals attached to your Pi, that are taking up the SPI channels, therefore conflicting with the plugin's use of SPI.
+
+## No LED output on a Raspberry Pi 4B (rev 1.4), and the log says 'Unsupported board'
+
+The dependency that this plugin relies on was not updated to add support for these boards as of the last release of the plugin. Please see [this issue](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/issues/73) for instructions of how to fix it.
 
 #### [Elecrow 5 inch HDMI touchscreen](https://www.elecrow.com/wiki/index.php?title=RC050_5_inch_HDMI_800_x_480_Capacitive_Touch_LCD_Display_for_Raspberry_Pi/_PC/_SONY_PS4)
 User reported that SPI failed to initialise with the above screen, however commenting out the lines the guide asked you to enter meant that both the screen and LEDs could work at the same time.
