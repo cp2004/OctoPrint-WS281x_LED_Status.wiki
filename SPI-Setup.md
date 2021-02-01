@@ -4,7 +4,7 @@ As a result of this, there are a couple of OS level configuration items that nee
 
 ## Initial Setup Wizard
 
-**Note:** You may need to reload the web UI after installing the plugin, to get the wizard to show up. It will not display if all settings are correct.
+**Note:** You may need to reload the web UI after installing the plugin, to get the wizard to show up. It will not display if all settings are correct or you have dismissed the wizard once already.
 
 * **Add the `pi` user to the `gpio` group.** Already configured on newer images. Means the `pi` users can access the GPIO pins.
    * Runs `sudo adduser pi gpio`
