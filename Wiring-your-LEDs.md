@@ -6,6 +6,8 @@ The guide below is based on the [Adafruit Raspberry Pi Wiring Guide](https://lea
 
 Unfortunately, using SPI you can only use one strip at a time with the Raspberry Pi, due to hardware limitations. If you have more than one, you can 'chain' them together to make one longer strip if you would like.
 
+**For a list of compatible strips**, please see [the LED strip configuration page](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/LED-Strip-configuration#strip-type).
+
 ## Raspberry Pi Wiring
 The hardest part about wiring with a Raspberry Pi is connecting up the 3.3v logic from the Pi to the strip that wants 5v. There are several ways you can do this, which are described in more detail below.
 
