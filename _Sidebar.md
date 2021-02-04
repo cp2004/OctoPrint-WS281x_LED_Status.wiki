@@ -1,3 +1,5 @@
+### Heads up! This documentation is migrating to Gitbook! Find it here: https://cp2004.gitbook.io/ws281x-led-status/
+
 * [Home](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Home)
 * [Features](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Features)
 * [Effects](https://github.com/cp2004/OctoPrint-WS281x_LED_Status/wiki/Effects)
