@@ -1,5 +1,13 @@
 # WS281X LED Status documentation
 
+## This documentation is migrating to Gitbook! Find it here: https://cp2004.gitbook.io/ws281x-led-status/
+
+**It will remain here for the time being, but all work will be done from the docs folder in the repo.**
+
+**Pages will slowly be removed from here with links to their equivalent on the new site**
+
+**Thank you for patience while this move is underway.**
+
 There's plenty to read here, all about how to use the plugin and what all the different bits do.
 
 Please read some of it before asking questions, there's likely information here that will help you significantly.
