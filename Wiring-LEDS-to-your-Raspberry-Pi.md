@@ -1,1 +1,1 @@
-# This page no longer exists, if you followed a help link please update the plugin!
+# This page no longer exists
